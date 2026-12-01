@@ -8,5 +8,6 @@ EditorBuildSettings:
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 0e4327b3247e15848bc637839b5ccc8d, type: 2}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 01747d4f087ff6d43ad17e7025ec3e1d, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d6c18ffc3e9382349966840a1ddd2502, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: a8479ecb33474324c9b59f4029bfb12c, type: 2}
   m_UseUCBPForAssetBundles: 0
